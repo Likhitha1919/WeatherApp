@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beautiful Weather — Exact Template</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="top">
+      <div class="left">
+        <h1 id="cityName">Some City</h1>
+        <div id="dayName" class="day">Monday</div>
+
+        <div class="meta">
+          <div class="meta-item">
+            <!-- humidity -->
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 2s-6 6-6 10a6 6 0 0012 0c0-4-6-10-6-10z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span id="humidity">50%</span>
+          </div>
+
+          <div class="meta-item">
+            <!-- wind -->
+            <svg class="icon" viewBox="0 0 24 24"><path d="M3 12h13a4 4 0 100-8 4 4 0 000 8H3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span id="wind">3 m/s</span>
+          </div>
+
+          <div class="meta-item">
+            <!-- pressure -->
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            <span id="pressure">1010 hPa</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <!-- hero image you uploaded -->
+        <!-- <img id="heroImg" src="/mnt/data/c1bf160a-aef2-4c77-883f-3c109cb0c620.png" alt="hero" class="hero" /> -->
+        <div id="currentTemp" class="temp">+20 °C</div>
+      </div>
+    </header>
+
+    <main>
+      <div class="controls">
+        <input id="cityInput" placeholder="Enter city name e.g. London" />
+        <button id="searchBtn">Search</button>
+        <!-- <button id="demoBtn">Demo</button> -->
+      </div>
+
+      <section id="forecast" class="forecast">
+        <!-- 7-day forecast cards injected here -->
+      </section>
+    </main>
+
+    <footer class="credit">
+      <small>Live data from OpenWeatherMap • Check your API_KEY in script.js</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

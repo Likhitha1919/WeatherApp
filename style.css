@@ -1,0 +1,73 @@
+:root{
+  --bg1:#003a6b;
+  --bg2:#0066b3;
+  --glass: rgba(255,255,255,0.06);
+  --text:#ffffff;
+  --muted:rgba(255,255,255,0.85);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+
+body{
+  background: radial-gradient(circle at 20% 10%, rgba(0,120,200,0.18), transparent 10%),
+              linear-gradient(180deg,#1e6aa6 0%, #043b69 55%, #001428 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+
+.app{
+  width:100%;
+  max-width:1100px;
+  background: transparent;
+  border-radius:14px;
+  padding:20px;
+}
+
+/* top */
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:20px;
+}
+
+.left{flex:1;padding-right:12px}
+.left h1{font-size:36px;margin:0 0 6px 0}
+.day{color:var(--muted);font-size:20px;margin-bottom:18px}
+
+.meta{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.meta-item{display:flex;gap:8px;align-items:center;color:rgba(255,255,255,0.9);font-size:15px}
+.icon{width:22px;height:22px;opacity:0.95}
+
+/* right hero */
+.right{width:380px;min-width:260px;text-align:right;position:relative}
+.hero{width:100%;max-width:380px;border-radius:10px;filter: drop-shadow(0 10px 30px rgba(0,0,0,0.6))}
+.temp{position:absolute;top:20px;right:20px;font-size:54px;font-weight:300;color:#fff;text-shadow:0 6px 22px rgba(0,0,0,0.5)}
+
+/* controls */
+.controls{margin-top:22px;display:flex;gap:10px;align-items:center}
+.controls input{flex:1;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background: rgba(255,255,255,0.03);color:var(--text);font-size:15px;outline:none}
+.controls button{padding:10px 14px;border-radius:10px;border:none;cursor:pointer;background: rgba(255,255,255,0.08);color:var(--text);font-weight:600}
+
+/* forecast */
+.forecast{margin-top:20px;display:flex;gap:14px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.card{background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));backdrop-filter: blur(6px);width:120px;min-height:160px;border-radius:12px;padding:14px;text-align:center;box-shadow: 0 6px 16px rgba(0,0,0,0.45);border:1px solid rgba(255,255,255,0.04)}
+.dayname{font-size:13px;letter-spacing:1px;color:rgba(255,255,255,0.9);margin-bottom:12px;text-transform:uppercase}
+.icon-md{width:56px;height:56px;margin:0 auto 10px;opacity:0.95}
+.card .temp{font-size:18px;font-weight:600;margin-top:6px}
+
+/* footer */
+.credit{margin-top:18px;text-align:center;color:rgba(255,255,255,0.65);font-size:13px}
+
+/* responsive */
+@media (max-width:880px){
+  .top{flex-direction:column-reverse;align-items:center}
+  .right{width:100%;text-align:center}
+  .temp{position:relative;top:auto;right:auto;margin-top:8px;font-size:42px}
+  .forecast{justify-content:center;gap:12px}
+}
